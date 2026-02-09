@@ -42,7 +42,7 @@ class TeamFilterTabs extends StatelessWidget {
               label: 'Mercedes',
               isSelected: controller.selectedTeam.value == F1Team.mercedes,
               color: Colors.tealAccent,
-              onTap: () => controller.filterByTeam(F1Team.mercedes ),
+              onTap: () => controller.filterByTeam(F1Team.mercedes),
             ),
             const SizedBox(width: 12),
             _buildChip(
@@ -56,7 +56,7 @@ class TeamFilterTabs extends StatelessWidget {
             _buildChip(
               label: 'Audi',
               isSelected: controller.selectedTeam.value == F1Team.audi,
-              color: Colors.black,
+              color: Colors.grey.shade600,
               onTap: () => controller.filterByTeam(F1Team.audi),
             ),
 
@@ -74,8 +74,7 @@ class TeamFilterTabs extends StatelessWidget {
               label: 'Aston Martin',
               isSelected: controller.selectedTeam.value == F1Team.astonmartin,
               color: Colors.green,
-              onTap:
-                  () => controller.filterByTeam(F1Team.astonmartin),
+              onTap: () => controller.filterByTeam(F1Team.astonmartin),
             ),
           ],
         ),
